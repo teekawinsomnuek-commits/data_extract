@@ -1,0 +1,11 @@
+
+    
+    
+    truncate table "northwind"."main"."shipping_status";
+    -- dbt seed --
+    
+          COPY "northwind"."main"."shipping_status" FROM '/workspaces/data_extract/seeds/shipping_status.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  
